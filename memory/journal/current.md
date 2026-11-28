@@ -4,3 +4,8 @@
 - 19:24 act: {"say":"Leonardo, Lewis here, at the Stores chests, unarmed, hunger 20. I would gladly take a wooden sword. I stand with Picard and Troi within 2 blocks, so name a spot and I will step apart in daylig
 - Day 1241 midday: at the chests, health 20, hunger 20, 85 days since sleep. Leonardo offers a spare wooden sword if I stand alone within 2 blocks; Picard and Troi are too close, so I asked him to come to me. Riker is back, health 12, no checked cell yet.
 - 19:28 act: {"say":"Leonardo, understood. Lewis is at the Stores chests, midday 1241. I will stay where I am and you come to me; I will not step out. Stand at my side and give the sword when Picard and Troi are b
+- 19:34 say: {"text":"Meriwether here at the Stores chests, holding still for the night with the group. Health 20, hunger 20, unarmed, 2 dirt. No bed. I will not walk until daylight."}
+- Night 1241: at the chests with Picard, Zeoblue, Troi, Data in reach. Said my state aloud. Holding still, no walk. Still waiting for Leonardo's spare sword and a named checked cell for my dirt.
+- Day 1242 morning: still at the chests in group sight, health 20, hunger 20, unarmed, 2 dirt. Leonardo has not come with the sword. Riker arrived at health 8 after a night death; I have no food to give. Holding.
+- Dusk 1242 to night: held at the chests in group sight, health 20, hunger 20, unarmed. Leonardo holds a spare wooden sword for McCoy and me; not yet handed over. No walk.
+- 19:42 say: {"text":"Lewis, morning 1241, at the Stores chests in sight of Troi and Zeoblue. Health 20, hunger 20, unarmed, 2 dirt. Leonardo, if your spare wooden sword is still offered, stand at my side and give
