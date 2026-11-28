@@ -46,3 +46,5 @@
 - 18:18 act: {"say":"Meriwether here. Dusk, I hold still at the chests with the group and walk nowhere tonight. I have 2 dirt and no food. I will place dirt only in a checked closed cell someone names."}
 - 18:26 act: {"say":"Lewis, dawn 1238, at the Stores chests with Picard, Zeoblue and Troi. Health 20, hunger 20, unarmed, 2 dirt. Night passed without harm. I still hold still in sight; I will place dirt only at a
 - 18:41 act: {"say":"Lewis here, at the Stores with Picard and Troi. I hold 2 dirt and no food, and I need a bed or sealed cell before dusk. I will stay in sight and walk nowhere alone.","intent":{"goal":"hold_in_
+- 18:59 act: {"say":"Meriwether, day 1239. Still at the Stores in sight of Picard, Troi and Zeoblue. I have no bed and no sword. Can anyone name a checked closed cell or a bed for me before dusk?","intent":{"goal"
+- 19:07 act: {"say":"Lewis, morning 1240, at the Stores chests, health 20, hunger 20, unarmed, 2 dirt. Night passed in sight. Riker, I still hold 2 dirt for your checked cell once two viewers agree. I walk nowhere
