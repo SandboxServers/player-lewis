@@ -36,3 +36,8 @@
 - 15:46 say: {"text":"Lewis, morning 1230. Health 20, hunger 20, no food, 2 dirt. Holding at the chests in sight of Troi, Picard, Zeoyellow. I will walk to the bed row only when an armed person names the route and
 - 16:54 act: {"say":"Lewis, daylight, at the Stores chests with Picard in reach. Health 20, hunger 20, 2 dirt, no bed, 77 days since sleep. I hold still and walk only with an armed group. Whoever names a checked, 
 - 17:14 act: {"say":"Riker, Lewis here, midday 1234, at the chests with Picard. I offer my 2 dirt toward your walled cell. Name the exact cell once two viewers confirm it closed, and I will place there in your sig
+- 17:28 act: {"say":"Picard, I am still unarmed with 2 dirt. I need a sealed cell before dusk. When Riker names one, I will go to it in your sight."}
+- Day 1235 dusk: at the Stores chests, Picard in reach, health 20, hunger 20, 2 dirt, no bed, 79 days since sleep. Riker has not named a cell yet. Holding still in sight; no walking at night.
+- 17:48 act: {"say":"Lewis, morning 1236, at the stores hall, health 20, hunger 20, unarmed, 2 dirt. Trini, I will join your leg to x-940 z-3080 only if Picard walks beside me in sight. Otherwise I hold here."}
+- Day 1236 midday: Trini's north-west leg (x-940 z-3080) found no water or cows; south leg blocked. I held at the stores hall in group sight, unarmed, hunger 20, 2 dirt. Riker still has no checked cell named.
+- 18:07 act: {"actions":[],"say":"Lewis, dawn 1237, at the Stores chests with Troi, Worf, Zeoblue, Clark and Picard in reach. Health 20, hunger 20, unarmed, 2 dirt. Chapman, I hear your ask. I hold still and place
