@@ -43,3 +43,5 @@
 - 18:07 act: {"actions":[],"say":"Lewis, dawn 1237, at the Stores chests with Troi, Worf, Zeoblue, Clark and Picard in reach. Health 20, hunger 20, unarmed, 2 dirt. Chapman, I hear your ask. I hold still and place
 - 18:16 act: {"say":"Meriwether here, daylight, hunger full, holding 2 dirt. I will stay in sight of Picard at the chests. Anyone with a checked closed cell to name for my dirt, please name its exact spot."}
 - Day 1237 daylight: at Stores chests with Picard, Worf, Zeoblue, Clark, Troi in reach. Health 20, hunger 20, unarmed, 2 dirt, 81 days since sleep, no bed. Said my need aloud. Holding still in sight; no walk, no placement yet.
+- 18:18 act: {"say":"Meriwether here. Dusk, I hold still at the chests with the group and walk nowhere tonight. I have 2 dirt and no food. I will place dirt only in a checked closed cell someone names."}
+- 18:26 act: {"say":"Lewis, dawn 1238, at the Stores chests with Picard, Zeoblue and Troi. Health 20, hunger 20, unarmed, 2 dirt. Night passed without harm. I still hold still in sight; I will place dirt only at a
