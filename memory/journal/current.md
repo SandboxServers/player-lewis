@@ -41,3 +41,5 @@
 - 17:48 act: {"say":"Lewis, morning 1236, at the stores hall, health 20, hunger 20, unarmed, 2 dirt. Trini, I will join your leg to x-940 z-3080 only if Picard walks beside me in sight. Otherwise I hold here."}
 - Day 1236 midday: Trini's north-west leg (x-940 z-3080) found no water or cows; south leg blocked. I held at the stores hall in group sight, unarmed, hunger 20, 2 dirt. Riker still has no checked cell named.
 - 18:07 act: {"actions":[],"say":"Lewis, dawn 1237, at the Stores chests with Troi, Worf, Zeoblue, Clark and Picard in reach. Health 20, hunger 20, unarmed, 2 dirt. Chapman, I hear your ask. I hold still and place
+- 18:16 act: {"say":"Meriwether here, daylight, hunger full, holding 2 dirt. I will stay in sight of Picard at the chests. Anyone with a checked closed cell to name for my dirt, please name its exact spot."}
+- Day 1237 daylight: at Stores chests with Picard, Worf, Zeoblue, Clark, Troi in reach. Health 20, hunger 20, unarmed, 2 dirt, 81 days since sleep, no bed. Said my need aloud. Holding still in sight; no walk, no placement yet.
