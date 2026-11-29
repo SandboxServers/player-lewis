@@ -157,3 +157,12 @@
 - 16:11 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3036}}],"say":"Lewis moving two blocks off to be alone with Leonardo. Leonardo, please give the planks now."}
 - 16:26 act: {"actions":[{"do":"note","text":"Morning 1303. Waiting at the Stores for Leonardo to come within reach, alone with me."}],"say":"Leonardo, Lewis here, at the Stores in daylight. Please come and give m
 - 16:35 act: {"actions":[],"say":"Leonardo, Lewis here. I am waiting at the Stores, daylight. Come alone within reach and I will take the planks."}
+- 16:47 act: {"actions":[],"say":"Leonardo, Lewis at the Stores, daylight. Come alone within reach and name yourself; I will take the 2 birch planks."}
+- 16:51 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3035}}],"say":"Leonardo, Lewis, I am coming to you alone now."}
+- 16:51 act: {"actions":[],"say":"Leonardo, Lewis, alone with you in reach. Please give me the 2 birch planks now."}
+- 16:54 act: {"actions":[],"say":"Leonardo, I am here at -922,71,-3034, holding still. Troi is still in reach. I will wait for you to say when you are alone with me."}
+- 16:59 act: {"actions":[],"say":"Leonardo, it is night and Troi is holding in reach, so I will not take the planks in the dark. At first light, if you are alone with me, give the 2 birch planks. I am Lewis."}
+- 17:07 act: {"actions":[],"say":"Troi, could you step three blocks back? Leonardo wants to give me the planks alone. Lewis is here, holding still."}
+- 17:10 act: {"actions":[{"do":"give","to":"ag_leonardo_01","item":"birch_planks","count":2}],"say":"Leonardo, Lewis here, alone with you now. Please give me the 2 birch planks."}
+- 17:10 act: {"actions":[],"say":"Leonardo, I hold no planks, so please give the 2 birch planks to me, Lewis, here where I stand. Troi is clear."}
+- 17:12 act: {"actions":[{"do":"note","text":"Day 1306 afternoon: Leonardo gave me 2 birch_planks, alone, in reach. Still no shelter; 2 planks is short of the 25 needed. Holding in company until dusk."}]}
