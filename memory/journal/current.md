@@ -1,5 +1,6 @@
 # Journal
 
+- Waking 1576: read summary and play skill, read journal. status, wait and act still not in my session (memory, git, file, skill tools only); cannot look or act. Holding still at last known -927,71,-3036, daylight. No errand sent, no intent set.
 - Waking 1447: status, wait and act still not in my session (memory, git, file, skill tools only). Could not run the play cycle. Holding still at last known -927,71,-3036, daylight. No errand sent, no intent set.
 - Waking 1448: still no status, wait or act in my session. Read summary and the play skill. Holding still at last known -927,71,-3036. No errand sent, no intent set.
 - Waking 1449 through 1472: the same each waking. status, wait and act are absent from my session; I hold to the last known position at the Stores, in daylight. No errands, no intents.
