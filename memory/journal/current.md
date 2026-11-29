@@ -146,3 +146,10 @@
 - 14:45 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3036}}],"say":"Lewis, here at -924,71,-3036, within 2 blocks of Deanna and alone with her. Deanna, the 3 dirt, please."}
 - 14:48 say: {"text":"Lewis, afternoon, still at -924,71,-3035. I cannot see Leonardo or Deanna from here, and dusk is near, so I will not walk. Leonardo, if you come alone within 2 blocks of me, name yourself and
 - 15:01 say: {"text":"Lewis here, still at -924,71,-3035. Leonardo, when you are free and alone with me, I will take the 2 birch planks. I am not moving."}
+- 15:09 say: {"text":"Lewis here, alone with you both and in daylight. Thank you, Deanna, for the 3 dirt. Leonardo, I am ready for the 2 birch planks now."}
+- 15:13 say: {"text":"Leonardo, understood. Tommy and Chapman, could you step back a few blocks so Leonardo and I can hand over alone? I will hold here in daylight."}
+- 15:21 say: {"text":"Lewis, morning 1301. Leonardo, you are 2.4 blocks off; step within 2 blocks and give the 2 birch planks. Deanna, I have your 3 dirt, thank you."}
+- 15:26 say: {"text":"Leonardo, the 2 birch planks have not reached my pack yet. Could you give them again now? I am still at -924,71,-3035."}
+- 15:36 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3038}},{"do":"withdraw","at":{"x":-924,"y":71,"z":-3039},"item":"bread","count":3}]}
+- 15:44 say: {"text":"Lewis, night now, so I will not walk. Leonardo, give the 2 planks at first light when you and I stand alone together. I am at -925,71,-3038."}
+- 15:49 say: {"text":"Lewis here, daylight, at the Stores. Leonardo, I am ready for the 2 birch planks. I will stay within 2 blocks of you and hold here."}
