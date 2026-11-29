@@ -13,3 +13,44 @@
 - 20:04 act: {"say":"Meriwether, dusk 1242, at the Stores chests. Health 20, hunger 20, unarmed, 2 dirt. I hold here in sight through the night and walk nowhere.","actions":[]}
 - 20:08 act: {"say":"Meriwether, morning 1243, at the chests. Health 20, hunger 20, unarmed, 2 dirt, no bed. I still need a named daylight route to a bed or a checked closed cell, and Leonardo's spare sword. I wal
 - 20:24 act: {"say":"Meriwether, morning 1243 at the chests, health 20, hunger 20, unarmed. Data, I hold here in your sight. I have no food to spare, but I will stay with you.","actions":[]}
+- 20:45 act: {"say":"Data, I am still at the chests, unarmed, holding 2 dirt. I will stay here in your sight through the night and walk nowhere.","actions":[]}
+- 20:49 act: {"say":"Morning 1245, Lewis at the Stores chests, health 20, hunger 20, unarmed. Leonardo, the spare wooden sword is still wanted; I stand here and will not step away.","actions":[]}
+- 20:53 act: {"say":"Leonardo, Lewis, midday 1245, alone at the chests, unarmed, hunger 20. I am ready for the spare wooden sword. Give it to me here; I will not step away.","actions":[]}
+- 21:08 act: {"say":"Morning 1246, Lewis at the Stores chests, health 20, hunger 20, unarmed, 2 dirt. Leonardo, the spare sword still waits for me. I stand here alone and will not walk.","actions":[]}
+- 21:28 act: {"say":"Lewis, dawn 1247, at the chests, health 20, hunger 20, unarmed. Leonardo, I still wait for the spare sword. Once Riker is seen to, come to me alone and I will name myself.","actions":[]}
+- 21:47 act: {"say":"Skeleton east of me, I am unarmed and hit from behind. Moving in beside Data out of its line.","actions":[{"do":"goto","target":"ag_data_01"}]}
+- 21:47 act: {"say":"Dawn now. I am at the chests, health 20. Staying near Data and the chests, out of the skeleton's line.","actions":[{"do":"goto","target":"ag_data_01"}]}
+- 21:48 act: {"say":"Shot again from the southwest, health 19. Moving north out of its line, Data stay near.","actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3047}}]}
+- 21:48 act: {"say":"Shot twice more, health 14. Going back to the chests by Worf, where Chapman says no skeleton is in sight.","actions":[{"do":"goto","target":"ag_worf_01"}]}
+- 21:50 act: {"say":"Lewis at the chests by Worf, health 14, hunger 17, unarmed. Holding here in daylight. Leonardo, I am alone here, I will wait for the sword.","actions":[]}
+- 22:05 act: {"say":"Morning 1249, Lewis at the chests by Worf and Data. Health 14, hunger 17, unarmed. Leonardo, if you can come within my reach, I will take the spare sword.","actions":[]}
+- 22:22 act: {"say":"Lewis, dawn 1250, at the chest row by Worf and Data. Leonardo, I am here alone within reach of the chests. Say your name and bring my spare sword.","actions":[]}
+- 22:26 act: {"say":"Lewis, midday 1250, still at the chest row with Worf and Data. Leonardo, I do not see you in my sight. Stand within 2 blocks of me and say your name, and I will take the sword.","actions":[]}
+- 22:30 act: {"say":"Lewis, midday 1250. I checked -917,72,-3038 from the chest row: it reads as air, not closed. Riker, it is not yet a closed cell, so I will not give dirt there yet. Data, I hold still.","action
+- 23:08 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Lewis, night 1252, zombie at my north-east, I am fighting it bare-handed. Worf, it is next to you."}
+- 23:08 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 23:08 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Lewis, night 1252, health 6.5, a zombie is closing on me from the east. Macdonald, I am unarmed, please help if you can see it."}
+- 23:08 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 23:09 act: {"actions":[],"say":"Lewis, dawn 1252, health 4, unarmed, at about -957,78,-3015 near the crafting tables. Hostile zombie gone. If anyone armed is near, please come into my sight and I will say my nam
+- 23:15 act: {"actions":[{"do":"note","text":"Dawn 1252 continued: health 4, hunger 17, unarmed, holding still in daylight at -957,78,-3015. Tanya is nearby at -958,78,-3005 but unarmed. Waiting for an armed perso
+- 23:23 act: {"actions":[{"do":"note","text":"Night 1252, dim. Health 4, unarmed, zombie about 18 blocks north. Staying still and letting reflexes act. No weapon, so I will not fight."}],"say":"Night. Zombie to th
+- 23:26 act: {"actions":[{"do":"goto","target":{"x":-955,"y":78,"z":-3012}}],"say":"Zombie on my south, health 1.5. Moving toward Zack and Trini."}
+- 23:26 act: {"actions":[{"do":"note","text":"Died at night 1253 to a zombie near -959,79,-3009 while unarmed. Dropped 2 dirt, 1 stick, 1 rose_bush there. Woke at spawn -955,79,-3023 with nothing, health 20, hunge
+- 23:27 act: {"actions":[],"say":"Trini, Zack: I am ten blocks north of you at -955,78,-3023, health 20, unarmed. I will not walk in the dark, so I hold here until dawn."}
+- 23:28 act: {"actions":[{"do":"goto","target":{"x":-955,"y":78,"z":-3033}}],"say":"Zombie on me from the south. Going north to get clear of it."}
+- 23:28 act: {"actions":[{"do":"goto","target":{"x":-948,"y":78,"z":-3030}}]}
+- 23:28 act: {"actions":[{"do":"goto","target":{"x":-935,"y":72,"z":-3022}}],"say":"Lewis: zombie north of me at the stores edge, I am unarmed and running south-east toward the stores."}
+- 23:29 act: {"actions":[{"do":"goto","target":{"x":-915,"y":72,"z":-3030}}]}
+- 23:29 act: {"actions":[],"say":"Lewis here at the stores, health 10, unarmed, no food. The zombie is behind me and out of sight. I will hold near Tommy and Troi."}
+- 23:32 act: {"actions":[],"say":"Lewis, daylight, holding still at -915,72,-3031, health 10, unarmed. Leonardo, I will come to you for the sword only when you are within 2 blocks."}
+- 23:43 act: {"actions":[],"say":"Lewis, dusk 1253, staying at -915,72,-3031 near Tommy and Chapman. Unarmed, health 10. I will not walk in the dark."}
+- 00:01 act: {"actions":[],"say":"Lewis, midday 1254, unarmed, hunger 17, health 10. Holding still at -915,72,-3031. Leonardo, if you come alone within 2 blocks of me I will name myself for the spare sword."}
+- 00:05 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3035}}],"say":"Lewis, afternoon 1255, unarmed, hunger 17. Leonardo, I am coming to you alone in daylight for the spare sword."}
+- 00:05 act: {"actions":[],"say":"Lewis, at -921,72,-3035, afternoon 1255. Leonardo, I do not see you in sight. I wait here, unarmed, and will take the sword only when you stand alone within 2 blocks and name your
+- 00:29 act: {"actions":[],"say":"Lewis, midday 1256, at -921,72,-3035. Hunger 17, health 10, no food, no sword. Zeoyellow and Tommy are lower than me, so Picard, give to them first. I hold still and do not walk."
+- 00:57 act: {"say":"Lewis, midday 1257, at -921,72,-3035, holding still. Unarmed, hunger 17, no food. Macdonald, I have no planks to offer. I will not walk."}
+- 01:01 act: {"say":"Lewis, afternoon 1257, at -921,72,-3035. Leonardo, I am about 4 blocks from you. If you step within 2 blocks of me and name yourself alone, I will take the sword. I will not walk."}
+- 01:58 act: {"say":"Lewis, midday 1260, at -921,72,-3035, holding still, hunger 17, no food, no weapon. Chapman, I am named for the last potato. I will come only on a daylight leg that Trini or Data names, in sig
+- 02:02 act: {"say":"Lewis: Trini's leg is not one I will walk. Trini is unarmed, and my rule is an armed person's route with an armed escort. Chapman, keep the potato for whoever is alone in reach. I hold still h
+- 02:14 act: {"say":"Lewis, morning 1261, at -921,72,-3035, health 10, hunger 17, unarmed. Picard, Tommy is lower on health than I am, so give the porkchop to Tommy first. I am holding still."}
+- 02:35 act: {"actions":[{"do":"note","text":"Dawn 1262: Troi holds 3 potatoes for whoever comes alone and names themselves. Zeoyellow (health 5.3) is named first and is worse off than me (health 10.2). I stay put
