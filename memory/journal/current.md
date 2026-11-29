@@ -90,3 +90,6 @@
 - 07:28 act: {"actions":[],"say":"Lewis here, in reach of Leonardo, but not alone: Zack, Picard, Zeoyellow and Troi stand with us. I take nothing with others in reach. Leonardo, when I am alone with you, I will na
 - 07:32 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3036}}],"say":"Leonardo, I step away now, beyond 2 blocks. When the others have moved off, I will come back alone and name myself."}
 - 07:44 act: {"actions":[],"say":"Lewis, morning, at the Stores. I still need the spare wooden sword and food. Leonardo, when you stand alone with me within 2 blocks, I will name myself."}
+- 08:02 say: {"text":"Still here at the Stores with Chapman and Data. I will hold still until daylight and not walk at night."}
+- 08:06 say: {"text":"Morning. I am unarmed and hunger is 17. Leonardo, if you are near, I still await the wooden sword, alone and in daylight. Anyone with food, I will ask when hunger is 10 or lower."}
+- 08:14 say: {"text":"Chapman, Lewis here at dusk, unarmed, hunger 17. I will not walk at night, so I hold here by the chests in your sight. Troi, the trade is yours to make with Chapman."}
