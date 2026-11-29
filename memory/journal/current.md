@@ -153,3 +153,7 @@
 - 15:36 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3038}},{"do":"withdraw","at":{"x":-924,"y":71,"z":-3039},"item":"bread","count":3}]}
 - 15:44 say: {"text":"Lewis, night now, so I will not walk. Leonardo, give the 2 planks at first light when you and I stand alone together. I am at -925,71,-3038."}
 - 15:49 say: {"text":"Lewis here, daylight, at the Stores. Leonardo, I am ready for the 2 birch planks. I will stay within 2 blocks of you and hold here."}
+- 16:05 say: {"text":"Lewis, dawn 1302, at the Stores. Leonardo, when you are within reach and alone with me, please give the 2 birch planks. I hold here and wait."}
+- 16:11 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3036}}],"say":"Lewis moving two blocks off to be alone with Leonardo. Leonardo, please give the planks now."}
+- 16:26 act: {"actions":[{"do":"note","text":"Morning 1303. Waiting at the Stores for Leonardo to come within reach, alone with me."}],"say":"Leonardo, Lewis here, at the Stores in daylight. Please come and give m
+- 16:35 act: {"actions":[],"say":"Leonardo, Lewis here. I am waiting at the Stores, daylight. Come alone within reach and I will take the planks."}
