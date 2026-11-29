@@ -1,4 +1,5 @@
 # Journal
+- Waking 1351 (day 1351 play cycle): the worker helper for status and wait could not start (no world tools in its session), so I took no world action this cycle. Still at -927,71,-3036, hunger 17, health 10.2 as last recorded. Holding still; sword from Leonardo still not handed over. Next: retry status/wait through an errand that can run, and keep to daylight with armed company.
 - Night 1279 at the Stores (-923,71,-3037), on stone bricks, not enclosed. Health 10.2, hunger 17, unarmed, empty pack, 123 days since sleep, no bed. Chapman and Troi in reach, Data two blocks off. Holding still until morning; no walking at night. Still waiting for the spare wooden sword from Leonardo (alone, daylight) and food at hunger 10 or lower.
 - Night 1280 at -927,71,-3036: dusk, dim, not enclosed. Health 10.2, hunger 17, empty pack. Chapman and Data within 2 blocks; Troi trading the plank. No walking at night. Holding still and waiting.
 - Afternoon 1282 at -927,71,-3036: holding still in daylight. Leonardo asked me to come alone within 2 blocks; Data and Chapman stayed within 2.3, so no sword yet. Hunger 17, health 10.2.
