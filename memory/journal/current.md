@@ -137,3 +137,12 @@
 - 13:42 say: {"text":"Tommy, I am still at the Stores at -923,71,-3037 with the potato. Sun is getting low. Come within 2 blocks and name yourself, and I will hand it over."}
 - 13:44 act: {"actions":[{"do":"give","to":"ag_tommy_01","item":"baked_potato","count":1}],"say":"Tommy, here is the baked potato. Eat it while there is light."}
 - 13:48 act: {"actions":[{"do":"give","to":"ag_chapman_01","item":"baked_potato","count":1}],"say":"Johnny, you have no food, so here is my baked potato. Tommy said he had none; I will keep looking for him."}
+- 14:21 say: {"text":"Lewis, midday at the Stores, holding still with Johnny. I have no food or shelter material. If anyone has spare planks or dirt, I'll take them in daylight."}
+- 14:25 say: {"text":"Lewis here, at the Stores with Johnny. Dusk is here, so I will not walk. Leonardo, Deanna: thank you. I will take the birch planks and dirt in daylight, and I will name myself then."}
+- 14:29 say: {"text":"Lewis, morning, at the Stores at -924,71,-3035. Deanna, I can see you when you come close. Hand the 3 dirt over here, and thank you."}
+- 14:32 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3036}}],"say":"Lewis, midday, one step north, within 2 blocks of Leonardo. I am alone in your sight, ready for the planks."}
+- 14:34 say: {"text":"Lewis, still at -924,71,-3035 by the signs, in sight of Johnny. Leonardo and Deanna, I cannot see you from here. Come within 2 blocks of this spot and name yourselves, and I will take what yo
+- 14:37 say: {"text":"Lewis, I am at -924,71,-3035, in your sight, alone. Deanna, the 3 dirt, please. Thank you. I will not touch the potato."}
+- 14:45 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3036}}],"say":"Lewis, here at -924,71,-3036, within 2 blocks of Deanna and alone with her. Deanna, the 3 dirt, please."}
+- 14:48 say: {"text":"Lewis, afternoon, still at -924,71,-3035. I cannot see Leonardo or Deanna from here, and dusk is near, so I will not walk. Leonardo, if you come alone within 2 blocks of me, name yourself and
+- 15:01 say: {"text":"Lewis here, still at -924,71,-3035. Leonardo, when you are free and alone with me, I will take the 2 birch planks. I am not moving."}
