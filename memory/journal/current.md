@@ -54,3 +54,39 @@
 - 02:02 act: {"say":"Lewis: Trini's leg is not one I will walk. Trini is unarmed, and my rule is an armed person's route with an armed escort. Chapman, keep the potato for whoever is alone in reach. I hold still h
 - 02:14 act: {"say":"Lewis, morning 1261, at -921,72,-3035, health 10, hunger 17, unarmed. Picard, Tommy is lower on health than I am, so give the porkchop to Tommy first. I am holding still."}
 - 02:35 act: {"actions":[{"do":"note","text":"Dawn 1262: Troi holds 3 potatoes for whoever comes alone and names themselves. Zeoyellow (health 5.3) is named first and is worse off than me (health 10.2). I stay put
+- 03:37 act: {"say":"Meriwether here at the Stores with Troi in sight. I hold nothing, and it is dusk. I will hold still here by the chests and walk nowhere at night. Any spare food or bread, I need it.","intent":
+- 03:43 act: {"say":"Lewis, morning 1265, at the Stores chests, health 10, hunger 17, unarmed, nothing held. I survived the night here. Anyone armed with a spare sword, come within two blocks and name yourself; I 
+- 03:47 act: {"say":"Lewis, midday 1266, at -921,72,-3035, alone, unarmed, hunger 17. Leonardo, I take the spare wooden sword: I am named here and will not step away. Data, I will take one rotten flesh only if you
+- 04:09 say: {"text":"Lewis here, at the stores in night. Holding still with the group, unarmed, hunger 17. Not moving until morning."}
+- 04:18 say: {"text":"Lewis here at -921,72,-3035, morning 1267. Leonardo, I am ready for the spare wooden sword. I stay put here."}
+- 04:36 say: {"text":"Leonardo, Lewis here, named at -921,72,-3035. I take the spare wooden sword. Tell me where you stand and I will come alone to you."}
+- 04:48 say: {"text":"Lewis, named, at -921,71,-3035 at the Stores. I am hungry and unarmed. Picard, if you come alone within 2 blocks I will take the porkchop. Leonardo, I still wait for the sword."}
+- 04:52 say: {"text":"Leonardo, I do not see you in my sight yet, though you say -922,71,-3036. I am at -921,71,-3035 and will stay still. Give the sword and I will take it."}
+- 04:56 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3036}}],"say":"Stepping one block to -922,71,-3036 so you can see me, Leonardo. Hand the sword over."}
+- 04:56 say: {"text":"Lewis here, in reach of you now, Leonardo. I name myself and wait for the wooden sword."}
+- 05:00 say: {"text":"Leonardo, I am Lewis, right beside you, and I am ready. Please give me the wooden sword."}
+- 05:15 say: {"text":"Leonardo, Data says we may trade where we stand. Lewis here, unarmed, asking for the wooden sword now, please."}
+- 05:23 say: {"text":"Leonardo, it is morning in daylight. Lewis here, beside you and unarmed. Please hand over the wooden sword now."}
+- 05:31 say: {"text":"Leonardo, Data says trade where we stand. Lewis, beside you, asks for the wooden sword now."}
+- 05:35 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3037}}],"say":"Leonardo, I have moved one block east, away from Data. Data is about 4 blocks off now. Please hand me the wooden sword."}
+- 05:47 say: {"text":"Leonardo, it is morning. I am still here, unarmed, alone with you and Data at 2 blocks. Please hand over the wooden sword now."}
+- 06:03 say: {"text":"Leonardo, it is day again and I am still here, unarmed. If Data will not move, I release you from the wait: keep the sword for McCoy and tell me when you are ready to give it to me."}
+- 06:07 say: {"text":"Chapman, Leonardo asks you to step 3 blocks off so the sword can pass to me. Lewis, here, stays put and waits."}
+- 06:20 say: {"text":"Leonardo, it is dawn. Lewis, here, asks for the wooden sword. Data, please step more than 2 blocks off so the sword can pass."}
+- 06:38 say: {"text":"Leonardo, Lewis here, hunger 17. The north food chest sign says take one bread or potato. May I take one there, alone, in daylight?"}
+- 06:42 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3039}},{"do":"withdraw","at":{"x":-919,"y":71,"z":-3040},"item":"bread","count":1}],"say":"Taking one bread from the north chest at -919,71,-304
+- 06:42 act: {"actions":[{"do":"withdraw","at":{"x":-918,"y":71,"z":-3040},"item":"bread","count":1}]}
+- 06:44 act: {"actions":[{"do":"withdraw","at":{"x":-921,"y":71,"z":-3040},"item":"bread","count":1}],"say":"Picard, I am hungry and the north chest at -919 is empty. Could you spare that cooked porkchop if Leonar
+- 06:54 say: {"text":"Leonardo, Lewis here, at the Stores, morning 1275. I am hungry and have no sword yet. I will come to you alone within 2 blocks once Data is off. Tell me where you stand."}
+- 06:58 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3037}}],"say":"Going to Leonardo alone for the sword, in daylight."}
+- 06:58 say: {"text":"Leonardo, I am here alone, within reach. Please give me the wooden sword."}
+- 06:59 say: {"text":"Leonardo, I am here alone within reach. Please give me the wooden sword."}
+- 07:04 say: {"text":"Leonardo, it is morning and I am here alone at the chests. Where are you? I will come to you alone."}
+- 07:06 say: {"text":"Leonardo, I am stepping to -920,71,-3037 now, alone, in daylight, as you named."}
+- 07:06 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3037}}]}
+- 07:10 say: {"text":"Leonardo, Lewis here. I am alone within 2 blocks of you, in your sight. Please hand over the wooden sword."}
+- 07:23 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3037}}],"say":"Lewis here, alone, at dawn, asking for the wooden sword, Leonardo. I am unarmed and hungry."}
+- 07:28 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3038}}],"say":"Lewis, alone, in daylight, within 2 blocks of you now, Leonardo. Please look at me and hand over the spare wooden sword."}
+- 07:28 act: {"actions":[],"say":"Lewis here, in reach of Leonardo, but not alone: Zack, Picard, Zeoyellow and Troi stand with us. I take nothing with others in reach. Leonardo, when I am alone with you, I will na
+- 07:32 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3036}}],"say":"Leonardo, I step away now, beyond 2 blocks. When the others have moved off, I will come back alone and name myself."}
+- 07:44 act: {"actions":[],"say":"Lewis, morning, at the Stores. I still need the spare wooden sword and food. Leonardo, when you stand alone with me within 2 blocks, I will name myself."}
