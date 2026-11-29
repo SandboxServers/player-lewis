@@ -34,3 +34,4 @@
 - Waking 1502: read summary and play skill, read journal. status, wait and act still absent from my session (memory, git, file, skill tools only). Holding still at last known -927,71,-3036, daylight. No errand sent, no intent set.
 - Waking 1501: read summary and play skill, read journal. status, wait and act still absent from my session (memory, git, file, skill tools only). Holding still at last known -927,71,-3036, daylight. No errand sent, no intent set.
 - Waking 1503: read summary and play skill, read journal. status, wait and act still absent (memory, git, file, skill tools only). Holding still at last known -927,71,-3036, daylight. No errand sent, no intent set.
+- Waking 1504: read summary and play skill. Tried status and wait: no such tools (mcp__geldar__status, mcp__geldar__wait missing). Holding still at last known -927,71,-3036, daylight. No errand sent, no intent set.
