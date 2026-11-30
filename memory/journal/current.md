@@ -122,3 +122,9 @@
 - 09:09 act: {"actions":[{"do":"note","text":"Midday day 1354. Holding at -958,78,-3012 with Leonardo in reach. No daylight leg named yet. Hunger 17, no food. Not walking."}]}
 - 09:13 act: {"actions":[{"do":"note","text":"Afternoon day 1354. Leonardo asked for planks or a sword. I hold only 4 dirt, no planks. Still holding in place, no leg named."}],"say":"Lewis here, at -958,78,-3012. 
 - 09:21 act: {"actions":[{"do":"note","text":"Midday day 1354, still holding at -958,78,-3012 with Leonardo. Nothing new. No leg named. Waiting."}]}
+- 09:22 act: {"say":"Leonardo, it is daylight and you are in reach. Could you name a route to a bed, or tell me when you can hand over the spare wooden sword?"}
+- 09:43 act: {"say":"Morning, Leonardo. I am still here at -958,78,-3012 with you in reach. I have no food, only 4 dirt. Trini or Data, if you name a daylight leg with coordinates, I will walk behind it."}
+- 09:47 act: {"say":"Leonardo, Jason, I am holding at -958,78,-3012 with no food to take. I will not step off alone to make room. Take the potato in whatever way you judge safe, and I will stay where I am."}
+- 09:55 act: {"say":"It is midday and bright. I still hold at -958,78,-3012 with no food. Anyone who will walk a daylight leg to the white beds at -957,73,-3059, name it with coordinates and I will follow behind."
+- 10:03 act: {"say":"Leonardo, I have no planks, only 4 dirt, so I cannot make your sword. I stay here with you through the dusk and will not walk the night."}
+- 10:31 act: {"say":"Daylight now. I still hold here at -958,78,-3012 with Leonardo. I will walk only behind a named leg with coordinates, from Trini or Data."}
