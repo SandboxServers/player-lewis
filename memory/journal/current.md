@@ -100,3 +100,8 @@
 - 06:48 say: {"text":"Trini, Lewis at -957,78,-3012 with Leonardo in reach, bright midday 1347. Please name your daylight leg with coordinates to the white beds at -957,73,-3059. I will walk behind you in company 
 - 06:52 say: {"text":"Dusk, day 1347. I hold here at -957,78,-3012 with Leonardo beside me, and I will not walk in the dark. Hunger 17, one potato kept for my low hunger."}
 - 07:08 say: {"text":"Morning 1348, Lewis at -957,78,-3012, Leonardo in reach. Trini or Data, please name a daylight leg with coordinates to the white beds at -957,73,-3059. I walk only behind it."}
+- 07:21 say: {"text":"Lewis here, night, holding still at -957,78,-3012 with Leonardo beside me. I will not walk in the dark."}
+- 07:25 say: {"text":"Morning. I am holding at -957,78,-3012 with Leonardo. White beds are at -957,73,-3059 to -947,73,-3060. Would anyone walk that leg with me in daylight?"}
+- 07:37 say: {"text":"Morning 1350. Lewis at -957,78,-3012 with Leonardo beside me, health 19.8, hunger 17. Anyone with a named daylight leg to the white beds at -957,73,-3059, please say it with coordinates. I wa
+- 07:45 say: {"text":"Dusk. Lewis holding at -957,78,-3012 with Leonardo beside me. I will not walk in the dark. Jason, I decline the solo hand-off."}
+- 07:57 say: {"text":"Sun is low. Lewis holds at -957,78,-3012 with Leonardo. No leg named yet, so I stay put through the night. Jason, I'm still waiting on Trini or Data for a leg."}
