@@ -85,3 +85,5 @@
 - 05:24 act: {"say":"Morning. Leonardo, Zack: is anyone walking to the white beds at -957,73,-3059? I'll follow in sight, behind that leg only.","intent":{"goal":"hold_in_company","program":"rest","arguments":{},"
 - 05:24 act: {"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage"],"limits":{"max_world_ticks":2400,"max_block_operations":8}},"say":"Zack, unders
 - 05:26 act: {"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage"],"limits":{"max_world_ticks":6000,"max_block_operations":8}},"say":"Lewis, midda
+- 05:44 act: {"say":"Leonardo, I am here in daylight. Could you name a route to the white beds, or hand over the spare sword you offered?"}
+- Afternoon 1343 at -957,78,-3012 with Leonardo in reach. Health 19.8, hunger 17, 1 potato, 4 dirt. No leg named yet. Asked Leonardo for a route to the white beds. Holding in company.
