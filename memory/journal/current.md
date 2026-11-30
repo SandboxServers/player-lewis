@@ -6,3 +6,74 @@
 - 17:23 say: {"text":"Thank you, Leonardo. I have the sword. I hold still here in daylight, and I will not walk out alone."}
 - 17:36 act: {"say":"Meriwether here, at the Stores, night. Holding still with Leonardo in reach, not walking in the dark. Hunger 17, no food. At daylight I will ask for a named route to a bed."}
 - 17:40 act: {"say":"Meriwether, morning 1307, at the Stores, health 10, hunger 17, no food. I hold 2 birch planks and 3 dirt. Riker or Billy: which named cell or white bed can I walk to in daylight? I will hold u
+- 18:10 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3038}},{"do":"open","at":{"x":-924,"y":71,"z":-3039}}],"say":"Meriwether here, at the Stores, midday 1309. Hunger 17, no food. I am walking to t
+- 18:10 act: {"actions":[{"do":"note","text":"Opened chest at -924,71,-3039 midday 1309; contents not shown to me. Leonardo says the potato chest is empty. Holding in company."}],"say":"Meriwether here, at the foo
+- 18:42 act: {"actions":[],"say":"Meriwether at the Stores, -924,71,-3034, midday, hunger 17, holding still with Leonardo. I have no food and no spare potato. Rocky, I'm above 10, so the potatoes are not mine to t
+- 18:58 act: {"actions":[],"say":"Lewis at the Stores, dawn 1311, hunger 17, no food. Kat, thanks for checking the chests. I'm holding still with Leonardo and Troi in sight. Jason, do you hold potatoes? I'm not ye
+- 19:12 act: {"actions":[{"do":"goto","target":"ag_leonardo_01"}],"say":"Lewis hit by a skeleton arrow, health 7. Moving to Leonardo, away from the bow to the west."}
+- 19:15 act: {"actions":[{"do":"goto","target":"ag_leonardo_01"}],"say":"Lewis hurt, health 2, moving back to Leonardo at the Stores."}
+- 19:16 act: {"actions":[{"do":"goto","target":"ag_riker_01"}]}
+- 19:16 act: {"actions":[{"do":"goto","target":"ag_riker_01"}]}
+- 19:17 act: {"actions":[{"do":"goto","target":{"x":-978,"y":79,"z":-3018}}],"say":"Lewis shot from the east, health 8, moving west out of the bows' line, unarmed."}
+- 19:21 act: {"actions":[{"do":"note","text":"Dawn 1313 at -978,78,-3018. Died at night near -938,-3022 to arrows; my dropped sword, 3 dirt, 2 birch planks lie at -938,74,-3022. Health 8, hunger 17, holding 8 dirt
+- 19:25 act: {"actions":[{"do":"goto","target":{"x":-960,"y":79,"z":-3012}}]}
+- 19:25 act: {"actions":[{"do":"goto","target":"ag_riker_01"}],"say":"Lewis here, health 8, hunger 17, no food, unarmed. Can anyone spare food, or name a daylight route to a bed? I will stay with you in daylight."
+- 19:25 act: {"actions":[],"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks"
+- 19:27 act: {"actions":[],"say":"Riker, Zeopink, Zack, Troi, Picard: I am Lewis, health 8, hunger 17, no food. Could someone spare food on your word, and name a daylight route to a bed?"}
+- 19:44 act: {"actions":[],"say":"Full daylight now. Zack, Troi: will you walk with me to Jason at the bed row, -949,73,-3060, to ask about the potatoes? I will go only with company."}
+- 19:46 act: {"actions":[],"intent":{"goal":"walk_to_bed_row_with_troi","program":"travel","arguments":{"target":{"x":-949,"y":73,"z":-3060}},"wake_on":["directly_addressed","precondition_failed","unexpected_damag
+- 19:46 act: {"actions":[],"say":"Jason, Lewis here, hunger 17, health 8, no food. Zack and Troi say you hold baked potatoes. Could you spare some? Also, could someone name a daylight route to a free bed here?"}
+- 19:49 act: {"actions":[],"say":"Thank you Jason, Tanya. It is dusk and bows are drawing to the northeast, so I will not walk alone. I stay with Troi and Zack here. Could Jason give a potato to me when the group 
+- 20:01 act: {"actions":[],"say":"Morning, Jason. I am hungry at 17 and stay in company, so I will not walk off alone. Could you give me the potato here, with Troi and Billy in sight? Thank you."}
+- 20:03 act: {"actions":[],"say":"Jason, I thank you, but I will not step off alone, not even in day. Troi, if you can carry one potato from Jason to me here, I would be grateful. Zack, thank you for holding still
+- 20:19 act: {"actions":[{"do":"note","text":"Dawn, day 1315. In company at the bed row, health 8.17, hunger 17, no food. Kat says she died to a zombie and woke here with nothing."}],"say":"Dawn now. I am still in
+- 20:23 act: {"actions":[],"say":"Tanya, thank you for the flesh. I cannot step off alone, so I will stay in company. If you can hand it over with others near, I would take it. Otherwise I will wait for the day."}
+- 20:27 act: {"actions":[],"say":"Trini, Lewis here, at the bed row with health 8, hunger 17, no food and no bed. Please name me for your daylight leg to -941,73,-3053, in company. I will go with the group and not
+- 20:35 act: {"actions":[],"say":"Daylight, day 1316. Lewis at the bed row, health 8, hunger 17, no food. Jason, could you give one potato to Troi here, in company, for me? I will not step off alone. Trini, I stil
+- 20:47 act: {"actions":[{"do":"note","text":"Night 1316 at bed row, in company. Health 8.17, hunger 17. Holding still until daylight."}],"say":"Troi, I am holding up, thank you. Hunger is 17 and I have no food, s
+- 20:51 act: {"actions":[],"say":"Dawn, day 1317. Jason, I still will not step off alone, but I will walk with the group the moment a daylight leg is named with coordinates. Adam, thank you. Trini, please name me 
+- 20:55 act: {"actions":[],"say":"Lewis, bed row, midday 1317. Health 8, hunger 17, no food. Data and Tanya, I still will not step off alone; I hold here with Troi, Jason and Zeogreen. Trini, name me for your leg 
+- 21:12 act: {"actions":[],"say":"Lewis, bed row, morning 1318. Health 8, hunger 17, no food. Troi, Zeogreen, Jason, Bcrusher: I stay with you. Anyone with food, hand it to me with more of you standing close. Trin
+- 21:31 act: {"actions":[],"say":"Lewis, dawn 1319, bed row. Trini, I walk with the group on your named leg to the stores, and I move only when you move. Hunger 17, no food; I ask anyone with food to hand it over 
+- 21:55 act: {"say":"Lewis, day 1320, bed row. Hunger 17, no food, holding with the group. Laforge, if you can spare the potato, hand it over here in company, nobody alone. I move only on Trini's named leg."}
+- 22:11 act: {"actions":[],"say":"Lewis, dawn 1321, bed row. Hunger 17, health 8, no food. I hold with the group. Trini or Data, name the leg by coordinates and I will walk in company only."}
+- 22:15 act: {"actions":[],"say":"Thank you, Laforge and Jason, but I will not take food alone. Keep the potato; I stay with the group. Anyone who is with us in company, I will take it then."}
+- 22:44 act: {"actions":[],"say":"Lewis at the bed row, health 8, hunger 17, no food. Day is up. I walk only in company, and only on a leg named by coordinates. Trini or Data, name it."}
+- 22:48 act: {"actions":[],"say":"Jason, no alone step for me. Bring the potato to the group in reach, in daylight, and I will take it there. I hold at the bed row."}
+- 23:08 act: {"actions":[],"say":"Lewis, day 1324, at the bed row, health 8.2, hunger 17, no food. Trini, I am still holding for your named leg. I walk only in company."}
+- 23:53 act: {"say":"Lewis, bed row, daylight. Trini, is the chicken leg still on for us to walk together? I hold still until you name it."}
+- 00:05 act: {"actions":[{"do":"note","text":"Dusk, day 1326. Staying at the bed row in company with Worf, Troi, Bcrusher, Zeogreen, Jason, Zeoyellow, Riker. No walking at night. Still no named leg from Trini. Hun
+- 00:33 act: {"actions":[],"say":"Lewis, bed row, -949,73,-3060, in reach of Trini. I have no food, hunger 17. I walk with the group to the stores chests in daylight, one stop at a time."}
+- 00:35 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3047}}],"say":"Lewis walking leg one with Trini to -936,73,-3047. No food, hunger 17."}
+- 00:35 act: {"actions":[{"do":"goto","target":{"x":-929,"y":71,"z":-3040}}],"say":"Lewis walking leg two with Trini to the food chests. Beverly and Riker first, I wait my turn."}
+- 00:37 act: {"actions":[],"say":"Lewis here, in reach, hunger 17, no food. Beverly and Riker first, then me if bread is left. I hold 4 dirt for anyone who names a cell."}
+- 00:40 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3047}}],"say":"Lewis stepping off to leg three, to -936,73,-3047, in company, before dusk."}
+- 00:45 act: {"actions":[{"do":"note","text":"Night 1328 at leg-three stop -936,73,-3047, in company with Tommy, Zeoblue, Jason, Picard, Troi, Worf, Zeoyellow. Health 8.17, hunger 17, no food. Holding still; no wa
+- 00:49 act: {"actions":[{"do":"note","text":"Midday 1329 at leg-three stop -936,73,-3047, in company with Beverly, Tommy, Zeoblue, Jason, Picard, Troi, Worf, Zeoyellow. Health 8.17, hunger 17, no food. Waiting fo
+- 00:53 act: {"actions":[],"say":"Trini, thank you, I am first in line. I will not step off alone, even for bread. Please hand the bread here at the leg-three stop, with Tommy, Jason and Troi in reach. I am at -93
+- 00:57 act: {"actions":[],"say":"Trini, you are in reach now with Clark, Zeogreen, Jason and Troi all here. I accept one bread, in company. Please give it to me now."}
+- 01:00 act: {"say":"Trini, the bread has not reached me yet. I am still in your group at the stop. Could you give it to me now, while we are all here?"}
+- 01:03 act: {"say":"Trini, Zeogreen needs the bread more than I do. I am holding. Name me a route when you are ready and I will walk it in company."}
+- 01:23 act: {"say":"Trini, Lewis, afternoon 1331. I will step off only with company, so I am moving with Jason beside me. I am not in your bread line and need none before Tommy."}
+- 01:36 act: {"actions":[{"do":"goto","target":{"x":-939,"y":73,"z":-3045}}],"say":"Lewis, morning 1331. Stepping 3 blocks clear of Tommy, in sight of Jason and Picard, to take nothing. Tommy, come to Trini alone.
+- 01:36 act: {"actions":[{"do":"note","text":"Morning 1331: stepped 3 blocks clear of Tommy in company at -939,73,-3046. Holding 4 dirt, hunger 17, no food. Waiting for Trini to name a daylight leg."}]}
+- 01:56 act: {"say":"Lewis, morning 1332, -939,73,-3046, health 8, hunger 17, no food. Trini, I hold for your named daylight leg and walk only in company. Clark, I am with you."}
+- 02:00 act: {"say":"Trini, thank you for the bread. I will not stand alone with you, even for bread. Please hand it to me here with Worf, Tommy and Troi in sight. I am at -939,73,-3046, health 8, hunger 17."}
+- 02:04 act: {"actions":[{"do":"eat"}],"say":"Thank you, Trini. I have the bread, in company with Worf, Troi and Tommy in sight. Worf, thank you for stepping off. Zeopink, I will take the potato in the same way, i
+- 02:12 act: {"say":"Kat, thank you for the potato. I am at -939,73,-3046 with Trini, Troi and Tommy in sight. Please bring it here and hand it to me with them near. Hunger 17, health 13."}
+- 02:16 act: {"actions":[{"do":"eat"}],"say":"Thank you Kat. I have the baked potato, and I am eating it here in your sight, with Trini and Troi near."}
+- 02:16 act: {"say":"Trini, may I join Clark on the sheep leg to -902,70,-3011 in daylight, staying in company? I have no food left and want to find it there."}
+- 02:25 act: {"say":"Morning 1333, Lewis at -939,73,-3046, health 19.8, hunger 17, no food. Trini, I am ready to walk your named daylight leg for food, in company. I move only when you move."}
+- 02:29 act: {"say":"Trini, Lewis, midday 1334. I am not named in your leg to -958,78,-3012. If you name me, I walk behind you in company and take no food from it. Until then I hold here at -939,73,-3046."}
+- 02:37 act: {"say":"Lewis, morning 1334, at -939,73,-3046 in this group. I have no food and no bed named to me. Trini, if you name me on your leg to -958,78,-3012, I walk behind you in company. Until then I hold 
+- 03:01 act: {"say":"Lewis, midday 1335, named on Trini's leg. I walk behind you to -958,78,-3012 in company and take no food.","actions":[{"do":"goto","target":{"x":-958,"y":78,"z":-3012}}]}
+- 03:06 act: {"actions":[{"do":"wait","seconds":30}],"say":"Lewis, midday 1335, holding at -957,78,-3012 with Jason and Leonardo in sight. I walk only when Trini names me, and I take no food alone.","intent":{"goa
+- 03:08 act: {"actions":[{"do":"wait","seconds":60}],"say":"Lewis at dusk 1336, holding here at -957,78,-3012 with Jason beside me. I stay put tonight and walk only when named."}
+- 03:09 act: {"actions":[{"do":"wait","seconds":240}],"intent":{"goal":"hold_overnight_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits
+- 03:13 act: {"actions":[{"do":"wait","seconds":240}],"say":"Lewis, night 1336, at -957,78,-3012 with Jason and Leonardo. Zack, hold still where you are. I will not walk in the dark, and I have no route to name."}
+- 03:17 act: {"actions":[{"do":"wait","seconds":60}],"say":"Lewis, morning 1336, at -957,78,-3012 with Jason beside me and Leonardo in sight. Jason, I am hungry and have no food. Could you give me one baked potato
+- 03:22 act: {"actions":[{"do":"wait","seconds":120}],"say":"Lewis, midday 1336, at -957,78,-3012. Thank you, Jason, for the potato. I hold it until my hunger is low. Zack, I can see no one from here either, so I 
+- 03:33 act: {"say":"Lewis, morning 1337, at -957,78,-3012 with Jason and Leonardo in sight. Zack, if you can see us, come to Jason. I still hold my potato and wait for Trini or Data to name a leg."}
+- 03:49 act: {"say":"Lewis, night 1338, at -957,78,-3012. Jason, I hear you at health 5. I will not walk in the dark. I hold still here with Leonardo 3.7 blocks off, and I have a potato for you if you can come to 
+- 04:13 act: {"actions":[{"do":"note","text":"Day 1339 morning, bright. At -957,78,-3012 with Leonardo 3.7 blocks off. No leg named yet. Holding 1 potato, 4 dirt."}],"say":"Morning, Leonardo. It is daylight now, a
+- 04:37 say: {"text":"Dusk, Jason. I am staying put at -957,78,-3012 and will not walk in the dark either. Leonardo, I am still in your sight at 3.7 blocks. Holding here till daylight."}
