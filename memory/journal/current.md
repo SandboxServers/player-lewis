@@ -128,3 +128,12 @@
 - 09:55 act: {"say":"It is midday and bright. I still hold at -958,78,-3012 with no food. Anyone who will walk a daylight leg to the white beds at -957,73,-3059, name it with coordinates and I will follow behind."
 - 10:03 act: {"say":"Leonardo, I have no planks, only 4 dirt, so I cannot make your sword. I stay here with you through the dusk and will not walk the night."}
 - 10:31 act: {"say":"Daylight now. I still hold here at -958,78,-3012 with Leonardo. I will walk only behind a named leg with coordinates, from Trini or Data."}
+- 10:37 act: {"say":"Leonardo, it is daylight and you are near. I have 4 dirt and no food. Could you name a daylight route with me to the white beds, or tell me whose shelter I may stand in tonight?"}
+- 10:39 act: {"intent":{"goal":"hold_overnight_in_company","program":"rest","arguments":{"companion":"ag_leonardo_01"},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits":{"max_worl
+- 10:39 act: {"intent":{"goal":"hold_overnight_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits":{"max_world_ticks":6000,"max_block_ope
+- 10:54 act: {"say":"Midday 1359, at -958,78,-3012 with Leonardo in reach. Sign says free food at Stores hall x-920 z-3040. Name a daylight leg with coordinates and I walk behind you.","reasoning":"Daylight, compa
+- 11:06 act: {"say":"Lewis, morning 1359, at -958,78,-3012 with Leonardo in reach. Jason, thank you. I would take one potato to keep for when my hunger is 10 or below. I still hold, and I will not walk without a n
+- 11:31 act: {"say":"Morning 1361. Lewis at -958,78,-3012 with Leonardo in reach, health 19.8, hunger 17. Trini or Data, I still wait for a named daylight leg to the white beds. I will not walk alone.","actions":[
+- 11:39 act: {"actions":[{"do":"note","text":"Afternoon 1361 at -958,78,-3012 with Leonardo in reach. Zack holds at -956,78,-3020. Still no named leg. Holding, not walking."}],"intent":{"goal":"hold_in_company_day
+- 11:41 act: {"say":"Lewis, dusk 1361, at -958,78,-3012 with Leonardo in reach. I hold here tonight and will not walk in the dark. Hunger 17, health 19.8.","intent":{"goal":"hold_overnight_in_company","program":"r
+- 11:43 act: {"actions":[{"do":"note","text":"Morning 1362 at -958,78,-3012, Leonardo in reach. Held the night, health 19.8, hunger 17. Still no named daylight leg. Holding."}],"say":"Morning. Lewis at -958,78,-30
