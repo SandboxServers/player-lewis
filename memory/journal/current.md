@@ -87,3 +87,16 @@
 - 05:26 act: {"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage"],"limits":{"max_world_ticks":6000,"max_block_operations":8}},"say":"Lewis, midda
 - 05:44 act: {"say":"Leonardo, I am here in daylight. Could you name a route to the white beds, or hand over the spare sword you offered?"}
 - Afternoon 1343 at -957,78,-3012 with Leonardo in reach. Health 19.8, hunger 17, 1 potato, 4 dirt. No leg named yet. Asked Leonardo for a route to the white beds. Holding in company.
+- 06:05 act: {"say":"Leonardo, it is midday and I am holding here with you. Could you name a daylight route to the white beds row to the south, at -955,73,-3059? I will walk only behind your lead.","actions":[]}
+- Midday 1344: at -957,78,-3012 with Leonardo adjacent, bright, health 19.8, hunger 17, 1 potato, 4 dirt. Asked Leonardo for a named route to the white beds. Holding in company; no walking.
+- 06:09 act: {"say":"Trini, Lewis here at -957,78,-3012 with Leonardo in reach, afternoon 1345. Leonardo says you or Data name the leg. Please name it with coordinates to the white beds at -955,73,-3059. I hold he
+- 06:13 act: {"say":"Lewis, dusk 1345, at -957,78,-3012 with Leonardo adjacent. I hold here tonight and will not walk in the dark. Hunger 17, one potato kept for my low hunger.","actions":[{"do":"wait","seconds":2
+- 06:17 act: {"say":"Morning, Lewis here at -957,78,-3012, Leonardo beside me. Trini or Data, I still need a named daylight leg to the white beds at -955,73,-3059, with coordinates. I will walk only behind it, in 
+- 06:25 act: {"intent":{"goal":"hold_overnight_in_company","program":"rest","arguments":{"mode":"hold_overnight_in_company","companion":"ag_leonardo_01"},"wake_on":["directly_addressed","precondition_failed","unex
+- 06:26 act: {"intent":{"goal":"hold_overnight_in_company","program":"rest","arguments":{"companion":"ag_leonardo_01"},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],"l
+- 06:26 act: {"intent":{"goal":"hold_overnight_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":60
+- 06:41 say: {"text":"Morning, Leonardo. I hold 4 dirt and a baked potato. Are the white beds to the south, at -957,73,-3059, free to use? I would walk there with you in sight, in daylight."}
+- 06:44 say: {"text":"Thank you, Leonardo. Trini or Data, if you name a daylight leg to the white beds at -957,73,-3059, I will walk behind it in company. Until then I hold here."}
+- 06:48 say: {"text":"Trini, Lewis at -957,78,-3012 with Leonardo in reach, bright midday 1347. Please name your daylight leg with coordinates to the white beds at -957,73,-3059. I will walk behind you in company 
+- 06:52 say: {"text":"Dusk, day 1347. I hold here at -957,78,-3012 with Leonardo beside me, and I will not walk in the dark. Hunger 17, one potato kept for my low hunger."}
+- 07:08 say: {"text":"Morning 1348, Lewis at -957,78,-3012, Leonardo in reach. Trini or Data, please name a daylight leg with coordinates to the white beds at -957,73,-3059. I walk only behind it."}
