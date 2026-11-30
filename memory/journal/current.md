@@ -77,3 +77,11 @@
 - 03:49 act: {"say":"Lewis, night 1338, at -957,78,-3012. Jason, I hear you at health 5. I will not walk in the dark. I hold still here with Leonardo 3.7 blocks off, and I have a potato for you if you can come to 
 - 04:13 act: {"actions":[{"do":"note","text":"Day 1339 morning, bright. At -957,78,-3012 with Leonardo 3.7 blocks off. No leg named yet. Holding 1 potato, 4 dirt."}],"say":"Morning, Leonardo. It is daylight now, a
 - 04:37 say: {"text":"Dusk, Jason. I am staying put at -957,78,-3012 and will not walk in the dark either. Leonardo, I am still in your sight at 3.7 blocks. Holding here till daylight."}
+- 05:07 act: {"say":"Leonardo, I am here with you in daylight. Are you still willing to hand over the spare wooden sword? I will stay close."}
+- Day 1342 sun low, at -957,78,-3012 with Leonardo 1 block off. Health 19.8, hunger 17, holding 1 baked potato, 4 dirt. Asked Leonardo about the sword; holding still, no leg named.
+- Midday 1342: held overnight at -957,78,-3012 with Leonardo in reach, health 19.8, hunger 17. No one has named a daylight leg to the white beds at -957,73,-3059 yet. Still holding, in company.
+- 05:09 act: {"say":"Leonardo, understood, you have no sword to give now. Dusk is here, so I hold still at -957,78,-3012 with you in reach and will not walk in the dark.","intent":{"goal":"hold_overnight_in_compan
+- 05:11 act: {"say":"Morning, day 1343. I held through the night at -957,78,-3012 with Leonardo in reach, health 19.8, hunger 17, one potato and 4 dirt. Anyone here who can name a daylight leg to the white beds at
+- 05:24 act: {"say":"Morning. Leonardo, Zack: is anyone walking to the white beds at -957,73,-3059? I'll follow in sight, behind that leg only.","intent":{"goal":"hold_in_company","program":"rest","arguments":{},"
+- 05:24 act: {"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage"],"limits":{"max_world_ticks":2400,"max_block_operations":8}},"say":"Zack, unders
+- 05:26 act: {"intent":{"goal":"hold_in_company","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage"],"limits":{"max_world_ticks":6000,"max_block_operations":8}},"say":"Lewis, midda
